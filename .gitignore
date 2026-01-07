@@ -1,0 +1,190 @@
+# Unity generated files
+Library/
+Temp/
+Obj/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# Unity3D generated meta files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity3D Generated File On Crash Reports
+sysinfo.txt
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.exe
+*.app
+Build/
+Builds/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+Logs/
+
+# User settings
+UserSettings/
+
+# Package manager lock file (generated)
+Packages/packages-lock.json
+
+# Burst cache
+Library/BurstCache/
+
+# Shader cache
+Library/ShaderCache/
+
+# Artifact database
+Library/ArtifactDB*
+
+# Source asset database
+Library/SourceAssetDB*
+
+# IL2CPP cache
+Library/il2cpp/
+
+# Bee build artifacts
+Library/Bee/
+
+# Temp artifacts
+Library/TempArtifacts/
+
+# State cache
+Library/StateCache/
+
+# Search index
+UserSettings/Search.index
+
+# Editor layouts
+UserSettings/Layouts/
+
+# Editor user settings
+UserSettings/EditorUserSettings.asset
+
+# Scene visibility state
+Library/SceneVisibilityState.asset
+
+# Mono manager
+Library/MonoManager.asset
+
+# Inspector expanded items
+Library/InspectorExpandedItems.asset
+
+# Editor snap settings
+Library/EditorSnapSettings.asset
+
+# Editor user build settings
+Library/EditorUserBuildSettings.asset
+
+# Build player prefs
+Library/BuildPlayer.prefs
+
+# Build settings
+Library/BuildSettings.asset
+
+# Last scene manager setup
+Library/LastSceneManagerSetup.txt
+
+# Library format version
+Library/LibraryFormatVersion.txt
+
+# Script mapper
+Library/ScriptMapper
+
+# Annotation manager
+Library/AnnotationManager
+
+# Expanded items
+Library/expandedItems
+
+# Editor only scripting settings
+Library/EditorOnlyScriptingSettings.json
+
+# Editor only virtual texture state
+Library/EditorOnlyVirtualTextureState.json
+
+# Sprite atlas database
+Library/SpriteAtlasDatabase.asset
+
+# Style catalog
+Library/Style.catalog
+
+# UIElements
+Library/UIElements/
+
+# Package cache (can be large)
+Library/PackageCache/
+
+# Script assemblies (generated)
+Library/ScriptAssemblies/
+
+# Artifacts
+Library/Artifacts/
+
+# Search
+Library/Search/
+
+# Unity Connect settings (personal)
+ProjectSettings/UnityConnectSettings.asset
+
+# Version control settings (personal)
+ProjectSettings/VersionControlSettings.asset
+
+# Preset manager (personal)
+ProjectSettings/PresetManager.asset
+
+# Editor settings (personal)
+ProjectSettings/EditorSettings.asset
+
+# Editor build settings (personal)
+ProjectSettings/EditorBuildSettings.asset
+
+# Scene template settings (personal)
+ProjectSettings/SceneTemplateSettings.json
+
+# Shader graph settings (personal)
+ProjectSettings/ShaderGraphSettings.asset
+
+# URP project settings (personal)
+ProjectSettings/URPProjectSettings.asset
+
+# VFX manager (personal)
+ProjectSettings/VFXManager.asset
+
+# XR settings (might be personal)
+ProjectSettings/XRSettings.asset
+
+# Burst AOT settings (generated)
+ProjectSettings/BurstAotSettings_*.json
+
+# Common burst AOT settings (generated)
+ProjectSettings/CommonBurstAotSettings.json
